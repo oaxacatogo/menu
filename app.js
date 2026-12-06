@@ -44,7 +44,7 @@ const productos = [
         precio_usd: 10,
         foto: "mezcal-trilogia"
     },
-    {
+    /* {
         categoria: "Moles",
         nombre: "Mole Negro 250 g",
         nombre_en: "Black Mole 250 g",
@@ -53,7 +53,7 @@ const productos = [
         precio: 50,
         precio_usd: 4,
         foto: "mole-negro"
-    },
+    }, */
     {
         categoria: "Moles",
         nombre: "Mole Negro 500 g",
@@ -94,7 +94,7 @@ const productos = [
         precio_usd: 8,
         foto: "chocolate-original"
     },
-    {
+    /* {
         categoria: "Chocolates",
         nombre: "Chocolate Almendrado",
         nombre_en: "Almond Chocolate",
@@ -103,7 +103,7 @@ const productos = [
         precio: 100,
         precio_usd: 8,
         foto: "chocolate-almendrado"
-    },
+    }, */
     {
         categoria: "Bebidas en polvo",
         nombre: "Jamaica en Polvo 300 g",
